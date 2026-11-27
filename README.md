@@ -2,7 +2,7 @@
 
 ## Project Title
 
-School Management System
+Hospital Management System
                                                     
 ## Student Information
 
@@ -17,8 +17,8 @@ This is a School Management System designed to reduce and eliminate paperwork us
 ## Technologies Used
 
 * HTML5
-* CSS3 (Coming Soon)
-* JavaScript (Coming Soon)
+* CSS3 (Few Elements I have added since i am still learning)
+* JavaScript (Few Elements I have added since i am still learning)
 * PHP (Coming Soon)
 * MySQL (Coming Soon)
 
@@ -26,7 +26,7 @@ This is a School Management System designed to reduce and eliminate paperwork us
 
 * `index.html` – Home Page
 * `about.html` – About Page
-* `contact.html` – Contact Page
+* `etc''
 
 ## GitHub Repository
 

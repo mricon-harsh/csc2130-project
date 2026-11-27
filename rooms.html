@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Hotel - Rooms</title>
+  <link rel="stylesheet" href="rooms.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <a href="index.html" class="logo">
+      <!-- IMAGE: assets/images/logo.png -->
+      <img src="assets/images/logo.png" alt="Sunrise Hotel logo" class="logo-img">
+      Sunrise Hotel
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html" class="active">Rooms</a></li>
+      <li><a href="booking.html">Book Now</a></li>
+      <li><a href="my-bookings.html">My Bookings</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-title">
+    <h1>Our Rooms</h1>
+  </header>
+
+  <!-- The room cards (with their images) are added here by rooms.js -->
+  <main>
+    <section id="rooms-section" class="section">
+      <div id="rooms-list"></div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 Sunrise Hotel</p>
+  </footer>
+
+  <!-- data.js must come first, because rooms.js uses it -->
+  <script src="data.js"></script>
+  <script src="rooms.js"></script>
+</body>
+</html>

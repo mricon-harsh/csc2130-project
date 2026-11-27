@@ -1,0 +1,114 @@
+/* my-bookings.css - styles for my-bookings.html */
+
+/* ---------- General ---------- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- Navigation bar ---------- */
+#navbar {
+  background-color: #1e3a5f;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  height: 40px;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  padding: 5px 10px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #e07b00;
+  border-radius: 5px;
+}
+
+/* ---------- Page title ---------- */
+.page-title {
+  background-color: #2c5282;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background-color: #e07b00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background-color: #b86400;
+}
+
+/* ---------- Footer ---------- */
+#footer {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ---------- Booking list ---------- */
+.booking-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.btn-cancel {
+  background-color: #c0392b;
+}
+
+.btn-cancel:hover {
+  background-color: #96281b;
+}
