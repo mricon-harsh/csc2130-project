@@ -1,0 +1,99 @@
+/* css/style.css
+   Styles shared by ALL pages: layout, menu, buttons, forms, tables, cards, footer.
+   Colours used:  dark green #134e4a   green #0f766e   gold #fbbf24   */
+
+/* ----- Reset and basics ----- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: #f4f7f6;
+}
+
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+.page-content { padding: 30px 0; min-height: 60vh; }
+a { color: #0f766e; text-decoration: none; }
+h1, h2, h3 { color: #134e4a; margin-bottom: 10px; }
+p { margin-bottom: 10px; }
+.center { text-align: center; }
+.note { font-size: 13px; color: #555; margin-top: 10px; }
+
+/* ----- Header and menu ----- */
+.site-header { background: #134e4a; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+.logo { color: white; font-size: 26px; font-weight: bold; letter-spacing: 2px; }
+#main-nav ul { list-style: none; display: flex; gap: 20px; }
+#main-nav a { color: white; }
+#main-nav a:hover { color: #fbbf24; }
+.menu-button { display: none; background: none; border: none; color: white; font-size: 28px; cursor: pointer; }
+
+/* ----- Buttons ----- */
+.btn {
+    display: inline-block; background: #0f766e; color: white;
+    padding: 10px 18px; border: none; border-radius: 5px;
+    cursor: pointer; font-size: 15px;
+}
+.btn:hover { background: #115e59; }
+.btn-grey { background: #6b7280; }
+.btn-grey:hover { background: #4b5563; }
+.btn-danger { background: #dc2626; }
+.btn-danger:hover { background: #b91c1c; }
+.btn-small { padding: 5px 10px; font-size: 13px; }
+
+/* ----- Forms ----- */
+.form-box {
+    background: white; padding: 25px; border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin: 20px 0;
+}
+label { display: block; margin: 12px 0 5px; font-weight: bold; }
+input, select, textarea {
+    width: 100%; padding: 10px; border: 1px solid #ccc;
+    border-radius: 5px; font-size: 15px; font-family: inherit;
+}
+.inline-form { display: inline-block; }
+
+/* ----- Messages ----- */
+.alert { padding: 12px 15px; border-radius: 5px; margin: 15px 0; }
+.alert ul { margin-left: 20px; }
+.alert-success { background: #d1fae5; color: #065f46; }
+.alert-error { background: #fee2e2; color: #991b1b; }
+
+/* ----- Tables ----- */
+.table-wrapper { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; margin: 10px 0; }
+th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; font-size: 14px; }
+th { background: #134e4a; color: white; }
+
+/* ----- Status badges (the class name matches the status word) ----- */
+.badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; text-transform: capitalize; }
+.badge-pending, .badge-unpaid, .badge-open { background: #fef3c7; color: #92400e; }
+.badge-approved, .badge-paid, .badge-available, .badge-resolved { background: #d1fae5; color: #065f46; }
+.badge-rejected, .badge-booked { background: #fee2e2; color: #991b1b; }
+.badge-cancelled { background: #e5e7eb; color: #374151; }
+
+/* ----- Room cards (used on home and hostels pages) ----- */
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px; margin: 20px 0;
+}
+.room-card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+.room-card img { width: 100%; height: 180px; object-fit: cover; background: #cbd5d1; display: block; }
+.room-card-body { padding: 15px; }
+.room-type { color: #6b7280; font-size: 14px; }
+.price { color: #0f766e; font-weight: bold; font-size: 18px; }
+
+/* ----- Footer ----- */
+.site-footer { background: #134e4a; color: white; text-align: center; padding: 20px 0; margin-top: 40px; }
+.site-footer p { margin: 0; }
+
+/* ----- Small screens (phones) ----- */
+@media (max-width: 700px) {
+    .menu-button { display: block; }
+    .header-inner { flex-wrap: wrap; }
+    #main-nav { display: none; width: 100%; }
+    #main-nav.open { display: block; }
+    #main-nav ul { flex-direction: column; gap: 10px; padding-top: 10px; }
+}

@@ -1,0 +1,5 @@
+/* css/auth.css - Styles for login.php and register.php */
+
+.auth-box { max-width: 450px; margin: 30px auto; }
+.auth-box h1 { text-align: center; }
+.auth-box p { text-align: center; margin-top: 15px; }

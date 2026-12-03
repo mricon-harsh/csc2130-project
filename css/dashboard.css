@@ -1,0 +1,23 @@
+/* css/dashboard.css - Styles for all student and admin pages */
+
+/* Side menu on the left, content on the right */
+.dashboard { display: flex; gap: 25px; align-items: flex-start; }
+
+.sidebar { width: 220px; background: #134e4a; color: white; padding: 20px; border-radius: 8px; flex-shrink: 0; }
+.sidebar h3 { color: #fbbf24; }
+.sidebar ul { list-style: none; }
+.sidebar li { margin: 10px 0; }
+.sidebar a { color: white; }
+.sidebar a:hover { color: #fbbf24; }
+
+.dashboard-content { flex: 1; min-width: 0; }
+
+/* Number boxes */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 15px; margin: 20px 0; }
+.stat-box { background: white; padding: 20px; border-radius: 8px; text-align: center; border-top: 4px solid #0f766e; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+.stat-box h2 { font-size: 28px; margin-bottom: 5px; }
+
+@media (max-width: 800px) {
+    .dashboard { flex-direction: column; }
+    .sidebar { width: 100%; }
+}

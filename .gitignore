@@ -1,0 +1,4 @@
+# Files Git should ignore
+.DS_Store
+Thumbs.db
+*.log

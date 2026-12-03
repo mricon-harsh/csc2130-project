@@ -1,0 +1,21 @@
+/* css/home.css - Styles only for the Home page (index.php) */
+
+.hero {
+    background: #134e4a url("../assets/images/hero.jpg") center / cover no-repeat;
+    color: white; text-align: center;
+    padding: 90px 20px; border-radius: 8px; margin-bottom: 30px;
+}
+.hero h1 { color: white; font-size: 38px; }
+.hero p { font-size: 18px; margin: 15px 0 25px; }
+
+.section-title { text-align: center; margin: 35px 0 15px; }
+
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.service-box { background: white; padding: 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.step { background: white; padding: 20px; border-radius: 8px; text-align: center; }
+.step span {
+    display: inline-block; width: 40px; height: 40px; line-height: 40px;
+    background: #fbbf24; color: #134e4a; font-weight: bold; border-radius: 50%; margin-bottom: 10px;
+}
